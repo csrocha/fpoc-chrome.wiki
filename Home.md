@@ -4,7 +4,7 @@ Esta es la Página Colaborativa (Wiki) para ayudar a los usuario a manejarse con
 
 ## Resolución de problemas
 
-### FPOC no encuentra a impresora fiscal 
+### FPOC no encuentra la impresora fiscal 
 
 Antes de cualquier acción verifique los siguientes puntos:
 
