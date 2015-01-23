@@ -14,7 +14,7 @@ Antes de cualquier acción verifique los siguientes puntos:
 
 Ahora verifiquemos el estado de la conexión dependiendo del sistema operativo que usa.
 
-* [Usted usa Linux].
-* [Usted usa Windows].
+* [[Usted usa Linux]]
+* [[Usted usa Windows]]
 * Usted usa MacOS.
 * Usted usa Android.
