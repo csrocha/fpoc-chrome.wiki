@@ -16,11 +16,15 @@ Asignarle al usuario que va a usar la impresora el grupo 'lp'
 
 * Agregar la siguiente linea al archivo /etc/modprobe.d/blacklist.conf
 
+"""
       blacklist usblp
+"""
 
 * Y descargar el usblp del kernel.
 
+"""
       $ sudo rmmod usblp
+"""
 
 * Vuelva a prender la impresora.
 
