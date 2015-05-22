@@ -8,4 +8,20 @@ Asignarle al usuario que va a usar la impresora el grupo 'lp'
 
 ## Si sigue sin funcionar.
 
-Remover el 'usblp'.
+### Remover el 'usblp'.
+
+#### En Ubuntu
+
+* Apague la impresora.
+
+* Agregar la siguiente linea al archivo /etc/modprobe.d/blacklist.conf
+
+    blacklist usblp
+
+* Y descargar el usblp del kernel.
+
+    $ sudo rmmod usblp
+
+* Vuelva a prender la impresora.
+
+* Fijesé en a aplicación Chrome si puede observar la impresora.
