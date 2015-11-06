@@ -6,7 +6,7 @@ Si quieres crear tu propia versión de driver para tu impresora deberías crear 
 
 Ese objeto _P_V_C_ contiene la lógica de comandos para el control del dispositivo. El control por usb o serial lo asocia devices.js. Deberías crear una entrada para USB y otra para SERIAL si es que lo soporta.
 
-Los comandos que tenés que implementar los podés ver en sevents.js . Por ejemplo, el evento "short_test"
+Los comandos que tenés que implementar los podés ver en [sevents.js](https://github.com/csrocha/fpoc-chrome/blob/master/src/sevents.js) . Por ejemplo, el evento "short_test"
 
     'short_test': function(session, event_id, event_data, printers, callback) {
         console.debug("[EVENT] Short test.");
